@@ -1,0 +1,3 @@
+[lint]
+# Ignore star imports for glider (it's a global environment)
+ignore = ["F403", "F405"]
